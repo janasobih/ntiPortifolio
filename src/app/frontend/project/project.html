@@ -1,0 +1,31 @@
+<section id="project" class="projects">
+  <div class="section-title">
+    <h2>Featured Projects</h2>
+  </div>
+
+  <div class="projects-grid">
+    @for (project of projects; track project._id) {
+      <div class="project-card">
+        <img [src]="project.img" [alt]="project.title" />
+
+        <div class="project-content">
+          <h3>{{ project.title }}</h3>
+
+          <p>{{ project.desc }}</p>
+
+          <div class="project-tech">
+            @for (tech of project.tech; track tech) {
+              <span>{{ tech }}</span>
+            }
+          </div>
+
+          <div class="project-links">
+            <a [href]="project.liveDemo" target="_blank" class="btn-fill"> Live Demo </a>
+
+            <a [href]="project.githubLink" target="_blank" class="btn-outline"> GitHub </a>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</section>

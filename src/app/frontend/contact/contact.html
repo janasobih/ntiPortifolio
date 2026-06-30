@@ -1,0 +1,33 @@
+<section id="contact" class="contact container py-5">
+  <div class="section-title text-center mb-5">
+    <h2>Contact Me</h2>
+    <p>
+      Let's work together! I'm always open to discussing new opportunities and creative projects.
+    </p>
+  </div>
+
+  <div class="contact-wrapper d-flex flex-column flex-lg-row gap-4">
+    <!-- INFO -->
+    <div class="contact-info">
+      @for (contact of contacts; track contact._id) {
+        <div class="info-card">
+          <h3>{{ contact.label }}</h3>
+          <p>{{ contact.value }}</p>
+        </div>
+      }
+    </div>
+    <!-- FORM -->
+    <form class="contact-form d-flex flex-column gap-3 flex-grow-1">
+      <div class="row d-flex flex-column flex-md-row gap-3">
+        <input type="text" placeholder="Your Name" />
+        <input type="email" placeholder="Your Email" />
+      </div>
+
+      <input type="text" placeholder="Subject" />
+
+      <textarea rows="6" placeholder="Your Message"></textarea>
+
+      <button class="btn-fill">Send Message</button>
+    </form>
+  </div>
+</section>

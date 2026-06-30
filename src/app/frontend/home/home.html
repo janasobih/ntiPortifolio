@@ -1,0 +1,27 @@
+<section id="home" class="home">
+  <div class="content">
+    <div class="text-content">
+      <div class="badge">👋 Welcome to my portfolio</div>
+
+      <h3>Hello I'm</h3>
+
+      <h1>{{ myHome.name }}</h1>
+
+      <div class="job-title">
+        <h2>{{ myHome.jopDesc }}</h2>
+      </div>
+
+      <p>
+        {{ myHome.aboutDesc }}
+      </p>
+
+      <div class="buttons">
+        <a routerLink="about" class="btn-fill">Learn More</a>
+      </div>
+    </div>
+
+    <div class="image-content">
+      <img [src]="myHome.img" />
+    </div>
+  </div>
+</section>
